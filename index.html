@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Canvas Drawing App</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="toolbar">
+            <button id="drawBtn" class="active" title="Draw">D</button>
+            <button id="eraseBtn" title="Erase">E</button>
+            <button id="stampBtn" title="Stamp">S</button>
+            <button id="undoBtn" title="Undo">&#8634;</button>
+            <button id="clearBtn" title="Clear canvas">C</button>
+        </div>
+
+        <div class="main">
+            <div class="controls">
+                <label class="control">
+                    min
+                    <input type="range" id="sizeInput" min="1" max="50" value="5">
+                    max
+                </label>
+
+                <label class="control">
+                    color
+                    <input type="color" id="colorInput" value="#000000">
+                </label>
+
+                <label class="control">
+                    stamp
+                    <select id="stampSelect">
+                        <option value="★">★</option>
+                        <option value="♥">♥</option>
+                        <option value="♦">♦</option>
+                        <option value="✓">✓</option>
+                    </select>
+                </label>
+            </div>
+
+            <canvas id="canvas" width="800" height="500"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

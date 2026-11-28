@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+.app {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background: white;
+    border: 2px solid black;
+}
+
+.toolbar button {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    background: white;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.toolbar button.active {
+    background: black;
+    color: white;
+}
+
+.controls {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: white;
+    border: 2px solid black;
+}
+
+canvas {
+    background: white;
+    border: 2px solid black;
+    cursor: crosshair;
+}
